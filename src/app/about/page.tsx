@@ -11,6 +11,7 @@ import { guarantee, packages, site } from "@/data/site";
 export const metadata: Metadata = {
   title: "About",
   description: `${site.mission} Learn how Train & Scale installs and runs your client-acquisition system.`,
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {

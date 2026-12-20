@@ -18,6 +18,7 @@ import { site, guarantee } from "@/data/site";
 export const metadata: Metadata = {
   title: "Train & Scale — Done-For-You Client Acquisition",
   description: guarantee.headline + " " + site.mission,
+  alternates: { canonical: "/" },
 };
 
 export default function Home() {

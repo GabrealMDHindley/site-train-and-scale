@@ -7,6 +7,7 @@ import { TIMEZONE_LABEL } from "@/lib/booking";
 export const metadata: Metadata = {
   title: "Book a Call",
   description: "Pick a day and time to talk with Train & Scale — booked right on the site.",
+  alternates: { canonical: "/book" },
 };
 
 export default function BookPage() {
